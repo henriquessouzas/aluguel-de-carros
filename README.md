@@ -36,6 +36,7 @@
 ## 📚 Índice
 
 - [Links Úteis](#-links-úteis)
+- [Telas](#️-telas)
 - [Sobre o Projeto](#-sobre-o-projeto)
 - [Funcionalidades Principais](#-funcionalidades-principais)
 - [Tecnologias Utilizadas](#-tecnologias-utilizadas)
@@ -65,6 +66,16 @@
 * 📖 **Histórias de Usuário:** [`/docs/historias-usuario.md`](./docs/historias-usuario.md)
 * 📖 **Supabase:** [https://supabase.com](https://supabase.com)
 * 📖 **Spring Boot Docs:** [https://docs.spring.io/spring-boot](https://docs.spring.io/spring-boot/docs/current/reference/html/)
+
+---
+
+## 🖼️ Telas
+
+Capturas feitas com dados fictícios.
+
+| Análise de pedidos, visão do agente | Meus pedidos, visão do cliente |
+|---|---|
+| ![Análise de pedidos, visão do agente](docs/telas/analise-pedidos.png) | ![Meus pedidos, visão do cliente](docs/telas/meus-pedidos.png) |
 
 ---
 
