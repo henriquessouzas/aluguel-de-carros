@@ -23,12 +23,12 @@
 
 ## 🚧 Status do Projeto
 
-[![Versão](https://img.shields.io/badge/Versão-v1.0.0-blue?style=for-the-badge)](https://github.com)
+[![Versão](https://img.shields.io/badge/Versão-v1.0.0-blue?style=for-the-badge)](https://github.com/henriquessouzas/aluguel-de-carros)
 ![Java](https://img.shields.io/badge/Java-25-007ec6?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.0.0-007ec6?style=for-the-badge&logo=springboot&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-3.9+-007ec6?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-007ec6?style=for-the-badge&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-6-007ec6?style=for-the-badge&logo=vite&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-007ec6?style=for-the-badge&logo=vite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-007ec6?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
@@ -105,7 +105,7 @@ O ciclo de vida de um pedido segue a máquina de estados: `EM_ANALISE → APROVA
 | Tecnologia | Versão | Uso |
 |------------|--------|-----|
 | React | 19 | Framework de UI |
-| Vite | 6 | Build tool e dev server |
+| Vite | 8 | Build tool e dev server |
 | React Router DOM | 7 | Roteamento SPA |
 | Axios | 1.x | Chamadas HTTP com interceptor JWT |
 | CSS puro | — | Estilização responsiva (sem framework) |
@@ -237,8 +237,8 @@ VITE_API_URL=http://localhost:8080/api
 
 ```bash
 # Clone o repositório
-git clone <URL_DO_REPOSITÓRIO>
-cd Aluguel-de-Carros
+git clone https://github.com/henriquessouzas/aluguel-de-carros.git
+cd aluguel-de-carros
 
 # Front-end
 cd frontend
@@ -247,7 +247,7 @@ cd ..
 
 # Back-end (baixa dependências Maven)
 cd backend
-./mvnw clean install -DskipTests
+mvn clean install -DskipTests
 cd ..
 ```
 
@@ -341,7 +341,7 @@ npm run dev
 ## 📂 Estrutura de Pastas
 
 ```
-Aluguel-de-Carros/
+aluguel-de-carros/
 ├── .gitignore
 ├── README.md
 ├── LICENSE
@@ -456,9 +456,7 @@ Esta seção documenta as divergências entre o modelo UML inicial (Commit 1) e 
 
 ## 👥 Autores
 
-| 👤 Nome | 🖼️ Foto | :octocat: GitHub | 💼 LinkedIn | 📤 Gmail |
-|---------|----------|-----------------|-------------|-----------|
-| &lt;Henrique Souza&gt; | <div align="center"><img src="https://joaopauloaramuni.github.io/image/aramunilogo.png" width="70px" height="70px"></div> | <div align="center"><a href="https://github.com/user1"><img src="https://joaopauloaramuni.github.io/image/github6.png" width="50px" height="50px"></a></div> | <div align="center"><a href="https://www.linkedin.com/in/user1"><img src="https://joaopauloaramuni.github.io/image/linkedin2.png" width="50px" height="50px"></a></div> | <div align="center"><a href="mailto:user1@gmail.com"><img src="https://joaopauloaramuni.github.io/image/gmail3.png" width="50px" height="50px"></a></div> |
+[Henrique Souza](https://github.com/henriquessouzas)
 
 ---
 
